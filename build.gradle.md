@@ -1,0 +1,1 @@
+Для build.gradle файла последнюю версию selenide берем отсюда https://mvnrepository.com/artifact/com.codeborne/selenide
